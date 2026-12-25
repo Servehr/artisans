@@ -1,0 +1,9 @@
+<quill-editor 
+   [styles]="height" 
+   [(ngModel)]="content"
+   [placeholder]="placeHolder"
+   (onContentChanged)="handleBlur()"
+   format="html"
+   (onEditorCreated)="onEditorCreated($event)"
+>
+</quill-editor>

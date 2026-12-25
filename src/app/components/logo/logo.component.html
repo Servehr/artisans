@@ -1,0 +1,21 @@
+<a 
+   routerLink="/" 
+   class="cursor-pointer"
+>
+   <!-- <app-image
+     [src]="src"
+     [alt]="alt"
+     class="cursor-none"
+     [objectFit]="'scale-down'"
+     [fullWidth]="false"
+     [fullHeight]="false"
+   >
+   </app-image> -->
+   <app-image
+     [src]="src"
+     [alt]="alt"
+     [customClass]="customClass()"
+     objectFit="contain"
+   >
+   </app-image>   
+</a>
